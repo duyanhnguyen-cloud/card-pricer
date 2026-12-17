@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 00:25",
+  "updated_at": "2026-12-18 01:27",
   "usd_to_vnd": 26000.0,
   "data": {
     "donruss lionel messi": {
@@ -420,7 +420,7 @@
       "stats": {
         "count": 10,
         "median_usd": 24.33,
-        "mean_usd": 778.48,
+        "mean_usd": 778.47,
         "low_usd": 2.0,
         "high_usd": 4499.99,
         "median_vnd": 632450
@@ -428,7 +428,7 @@
       "last_sold": [
         {
           "title": "Erling Haaland #333",
-          "price_usd": 2.26,
+          "price_usd": 2.08,
           "sold_date": "SportsCardsPro",
           "url": "https://www.sportscardspro.com/game/soccer-cards-2026-panini-prizm-fifa/erling-haaland-333"
         },
@@ -440,7 +440,7 @@
         },
         {
           "title": "Erling Haaland #15",
-          "price_usd": 2.55,
+          "price_usd": 2.48,
           "sold_date": "SportsCardsPro",
           "url": "https://www.sportscardspro.com/game/soccer-cards-2026-panini-prizm-fifa-screamers/erling-haaland-15"
         },
@@ -482,7 +482,7 @@
         },
         {
           "title": "Erling Haaland [Wave] #333",
-          "price_usd": 6.43,
+          "price_usd": 6.5,
           "sold_date": "SportsCardsPro",
           "url": "https://www.sportscardspro.com/game/soccer-cards-2026-panini-prizm-fifa/erling-haaland-wave-333"
         }
