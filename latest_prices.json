@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18 11:36",
+  "updated_at": "2026-12-18 12:30",
   "usd_to_vnd": 26000.0,
   "data": {
     "donruss lionel messi": {
       "stats": {
         "count": 10,
         "median_usd": 7.36,
-        "mean_usd": 452.14,
-        "low_usd": 3.07,
+        "mean_usd": 452.06,
+        "low_usd": 2.25,
         "high_usd": 2183.16,
         "median_vnd": 191360
       },
@@ -26,7 +26,7 @@
         },
         {
           "title": "Lionel Messi #154",
-          "price_usd": 3.07,
+          "price_usd": 2.25,
           "sold_date": "SportsCardsPro",
           "url": "https://www.sportscardspro.com/game/soccer-cards-2025-panini-donruss-road-to-fifa/lionel-messi-154"
         },
@@ -77,16 +77,16 @@
     "match attax skill star lionel messi": {
       "stats": {
         "count": 8,
-        "median_usd": 8.41,
-        "mean_usd": 10.54,
+        "median_usd": 7.62,
+        "mean_usd": 9.07,
         "low_usd": 2.65,
-        "high_usd": 28.58,
-        "median_vnd": 218790
+        "high_usd": 20.0,
+        "median_vnd": 198120
       },
       "last_sold": [
         {
           "title": "Lionel Messi #430",
-          "price_usd": 11.76,
+          "price_usd": 6.32,
           "sold_date": "SportsCardsPro",
           "url": "https://www.sportscardspro.com/game/soccer-cards-2025-topps-match-attax-uefa/lionel-messi-430"
         },
@@ -98,7 +98,7 @@
         },
         {
           "title": "Lionel Messi #HOF4",
-          "price_usd": 28.58,
+          "price_usd": 20.0,
           "sold_date": "SportsCardsPro",
           "url": "https://www.sportscardspro.com/game/soccer-cards-2024-topps-match-attax-uefa-hall-of-fame/lionel-messi-hof4"
         },
@@ -122,7 +122,7 @@
         },
         {
           "title": "Lionel Messi #466",
-          "price_usd": 5.24,
+          "price_usd": 7.5,
           "sold_date": "SportsCardsPro",
           "url": "https://www.sportscardspro.com/game/soccer-cards-2022-topps-match-attax-uefa-champions-league/lionel-messi-466"
         },
@@ -138,7 +138,7 @@
       "stats": {
         "count": 10,
         "median_usd": 37.25,
-        "mean_usd": 395.54,
+        "mean_usd": 395.46,
         "low_usd": 2.85,
         "high_usd": 3500.0,
         "median_vnd": 968500
@@ -182,7 +182,7 @@
         },
         {
           "title": "Lionel Messi #15",
-          "price_usd": 4.93,
+          "price_usd": 4.04,
           "sold_date": "SportsCardsPro",
           "url": "https://www.sportscardspro.com/game/soccer-cards-2026-panini-prizm-fifa-scorers-club/lionel-messi-15"
         },
@@ -194,7 +194,7 @@
         },
         {
           "title": "Lionel Messi [Variation] #10",
-          "price_usd": 102.26,
+          "price_usd": 102.34,
           "sold_date": "SportsCardsPro",
           "url": "https://www.sportscardspro.com/game/soccer-cards-2026-panini-prizm-fifa/lionel-messi-variation-10"
         },
@@ -209,11 +209,11 @@
     "panini prizm cristiano ronaldo": {
       "stats": {
         "count": 10,
-        "median_usd": 37.14,
-        "mean_usd": 2521.36,
+        "median_usd": 34.87,
+        "mean_usd": 2520.9,
         "low_usd": 3.25,
         "high_usd": 16834.74,
-        "median_vnd": 965640
+        "median_vnd": 906490
       },
       "last_sold": [
         {
@@ -248,7 +248,7 @@
         },
         {
           "title": "Cristiano Ronaldo [Silver] #367",
-          "price_usd": 48.5,
+          "price_usd": 43.95,
           "sold_date": "SportsCardsPro",
           "url": "https://www.sportscardspro.com/game/soccer-cards-2026-panini-prizm-fifa/cristiano-ronaldo-silver-367"
         },
@@ -354,7 +354,7 @@
       "stats": {
         "count": 9,
         "median_usd": 3.29,
-        "mean_usd": 287.36,
+        "mean_usd": 287.25,
         "low_usd": 1.74,
         "high_usd": 1530.5,
         "median_vnd": 85540
@@ -374,7 +374,7 @@
         },
         {
           "title": "Jude Bellingham #114",
-          "price_usd": 1.99,
+          "price_usd": 1.75,
           "sold_date": "SportsCardsPro",
           "url": "https://www.sportscardspro.com/game/soccer-cards-2026-panini-prizm-fifa/jude-bellingham-114"
         },
@@ -404,7 +404,7 @@
         },
         {
           "title": "Jude Bellingham [Variation] #114",
-          "price_usd": 13.25,
+          "price_usd": 12.5,
           "sold_date": "SportsCardsPro",
           "url": "https://www.sportscardspro.com/game/soccer-cards-2026-panini-prizm-fifa/jude-bellingham-variation-114"
         },
